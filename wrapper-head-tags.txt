@@ -1,0 +1,31 @@
+HOW TO ADD THE LINK PREVIEW AND HOME-SCREEN ICON (GitHub Pages wrapper)
+
+1) In your GitHub repo for ericofarm.com (the one that holds the wrapper index.html), upload these files to the SAME folder as index.html:
+      og-image.jpg
+      apple-touch-icon.png
+      favicon-32.png
+      favicon-192.png
+
+2) Open the wrapper index.html and paste these lines inside <head> ... </head>:
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Balai Haraya">
+<meta property="og:title" content="Balai Haraya | Your Stay Guide">
+<meta property="og:description" content="Directions, WiFi, house rules and help for your stay at Erico Farm, Balamban, Cebu.">
+<meta property="og:image" content="https://ericofarm.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Balai Haraya">
+
+3) Commit. Wait a minute or two, then test by sending your ericofarm.com link to yourself in WhatsApp or Messenger.
+   Preview cards are cached by WhatsApp and Messenger, so an old preview may show for a while.
+
+NOTE: The preview uses the wrapper page, so every guest link will show the same card (no guest names). That is intended: the guest's private booking reference stays out of the preview.
+
+TEST FOR THE SHORTER GUEST LINK
+After you deploy the new Code.gs, open  https://ericofarm.com/?stay=<a real booking reference, e.g. FS-ABC123>
+If it opens that guest's Stay Guide, set  const SHORT_GUIDE_LINKS = true;  near the top of Code.gs and deploy again. If it opens the booking page instead, leave it as false (your current links keep working), and send me the wrapper index.html so I can make it pass the ?stay= part through.
