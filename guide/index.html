@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Balai Haraya — Your Stay Guide</title>
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Balai Haraya">
+<meta property="og:title" content="Balai Haraya | Your Stay Guide">
+<meta property="og:description" content="Directions, WiFi, house rules and help for your stay at Erico Farm, Balamban, Cebu.">
+<meta property="og:image" content="https://ericofarm.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Balai Haraya">
+<style>
+  html, body { margin:0; padding:0; height:100%; overflow:hidden; }
+  iframe { border:none; width:100%; height:100vh; display:block; }
+</style>
+</head>
+<body>
+  <iframe id="app" allow="clipboard-write"></iframe>
+  <script>
+    // Forwards whatever comes after your domain (e.g. ?page=arrival&ref=FS-XXXX) straight
+    // through to the Apps Script app, so personalized guest links keep working correctly
+    // even when visited via www.ericofarm.com instead of the raw script.google.com URL.
+    var APP_URL = 'https://script.google.com/macros/s/AKfycbzt5eCdAhtMbRSBSuPIF8wwuUuckcrQc_FUfJdf5gWh_g8Om5r6a3YBTExwsFbu4XHoIA/exec';
+    document.getElementById('app').src = APP_URL + window.location.search;
+  </script>
+</body>
+</html>
